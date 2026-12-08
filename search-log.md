@@ -11,4 +11,5 @@
 - **Metadata Enrichment:**
   - `Year` populated: 383 / 403
   - `DOI` populated (via URL extraction, CrossRef, and OpenAlex): 187 / 403
-- **Output Files:** `01_GoogleScholar_SE203446_final_v2.csv`, `01_GoogleScholar_SE203446_final_v2.xlsx`
+  - `Abstract` full-text enriched (via OpenAlex, Semantic Scholar, arXiv API, and HTML metadata): 210 / 403 (remaining 193 retain original Google Scholar snippets)
+- **Output Files:** `01_GoogleScholar_SE203446_verified.csv`, `01_GoogleScholar_SE203446_verified.xlsx`
