@@ -43,13 +43,22 @@ Screening followed the sequential protocol in `rq-check.md` (`IC-Y` $\rightarrow
 | **Deduplication** | Duplicate records removed (`EC-D`) | **-6** |
 | **Incomplete records removed** | Records still lacking Abstract after multi-source enrichment | **-57** |
 | **Records Screened (Title & Abstract)** | Clean dataset evaluated in Round 1 (`LHDKhoa_SE203548.xlsx`) | **473** |
-| $\hookrightarrow$ **Include (Round 1)** | Meets `IC-Y`, `IC-L`, `IC-T`, `IC-I`; no `EC` violated | **14** |
-| $\hookrightarrow$ **Unsure (Deferred to Round 2)** | Seed papers / Zenodo artifacts / LLM resolution needing full-text check | **4** |
+| $\hookrightarrow$ **Include (Round 1)** | Meets `IC-Y`, `IC-L`, `IC-T`, `IC-I`; no `EC` violated (`PASS`) | **14** |
+| $\hookrightarrow$ **Unsure (Deferred to Round 2)** | Pending full-text verification (`IC-T`: 3; `IC-I`: 1) | **4** |
+| $\quad$ • Pending `IC-T` check | Book chapter (`Springer eBooks`, Berry et al. 2025) & 2 `Zenodo` companion artifacts | **3** |
+| $\quad$ • Pending `IC-I` check | LLM ambiguity resolution paper (Tahir et al. 2026) needing detection/lexicon check | **1** |
 | $\hookrightarrow$ **Exclude (Round 1)** | Total excluded at Title & Abstract stage | **455** |
-| $\quad$ • `IC-Y` (Out of Year Range) | Published before 2017 (pre-PURE baseline; 8 RE papers noted for snowballing) | `[điền số từ Colab]` |
-| $\quad$ • `IC-L` (Non-English) | Non-English title/publication (e.g., Chinese titles) | `[điền số từ Colab]` |
-| $\quad$ • `EC-O` (Off-topic) | Outside Software Requirements Engineering | `[điền số từ Colab]` |
-| $\quad$ • `EC-S` (Secondary Study) | Mapping studies / systematic or scoping reviews | `[điền số từ Colab]` |
+| $\quad$ • `IC-Y` (Out of Year Range) | Published before 2017 (pre-PURE baseline; 8 RE papers noted for snowballing) | **212** |
+| $\quad$ • `IC-L` (Non-English) | Non-English title/publication (Chinese titles) | **2** |
+| $\quad$ • `EC-O` (Off-topic) | Outside Software Requirements Engineering (biomedical, acoustics, radar/GNSS, physics, etc.) | **228** |
+| $\quad$ • `EC-S` (Secondary Study) | Mapping studies / systematic or scoping reviews (incl. 1 SE mapping study) | **4** |
 | $\quad$ • `EC-P` (Non-peer-reviewed) | Preprints (`arXiv`, `Zenodo`) in SE/CS lacking peer review | **2** |
 | $\quad$ • `IC-I` (Not Matching Intervention) | SE/RE papers (2017–2026) not addressing ambiguity/weak-word/smell detection | **7** |
 | **Advancing to Round 2 (Full-Text)** | `Include` (`14`) + `Unsure` (`4`) | **18** |
+
+---
+
+## 4. Next Steps (Round 2 — Full-Text Screening)
+1. Retrieve full-text PDFs for the **18** advancing records (`14 Include` + `4 Unsure`, including locating companion full papers for the 2 Zenodo artifacts).
+2. Re-verify Round 1 criteria and evaluate Round 2 criteria (`IC-E` $\rightarrow$ `EC-S` $\rightarrow$ `EC-N` $\rightarrow$ `EC-A`).
+3. Review the **8** pre-2017 RE/ambiguity records flagged under `IC-Y` as backward snowballing / foundational lexicon baseline references.
