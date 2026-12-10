@@ -1,4 +1,3 @@
-[evidence-table.md](https://github.com/user-attachments/files/36085868/evidence-table.md)
 # Evidence table (7 studies included)
 
 | Record ID | Tác giả (năm) | Venue | Loại nghiên cứu | Dữ liệu / Corpus | Ngôn ngữ yêu cầu | Phương pháp phát hiện | Lexicon / loại smell | Chỉ số & kết quả chính | Dùng PURE? | Có báo cáo prevalence? | Liên hệ Sub-RQ1 (tỷ lệ gắn cờ) | Liên hệ Sub-RQ2 (overlap/đồng thuận) | Hạn chế |
