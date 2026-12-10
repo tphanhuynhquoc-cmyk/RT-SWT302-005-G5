@@ -51,7 +51,7 @@ Evaluated across the 4 Round 2 `Include` papers from the main funnel (`Near_RQ` 
 
 | Candidate (`Include` V2) | Year (Age to 2026) | `Near_RQ` (P/I/C/O) | Total Refs | Citations (Table / S2) | Cit./Year (`2026 - Year + 1`) | Result |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Ezzini et al. (2021)** (`10.1109/icse43902.2021.00133`) | 2021 (6 yrs) | **3/4** (`P,I,O`) | **87** | **66** (S2) / 98 (OpenAlex) | **11.00** (S2) / 16.33 (OA) | **SELECTED AS SEED** (Passes all 4 conditions; ties with Ribeiro & Berry on `Near_RQ` 3/4 and `I+O`, wins tie-breaker via higher citations/year, newer year, and longest reference list) |
+| **Ezzini et al. (2021)** (`10.1109/icse43902.2021.00133`) | 2021 (6 yrs) | **3/4** (`P,I,c,O`) | **87** | **66** (S2) / 98 (OpenAlex) | **11.00** (S2) / 16.33 (OA) | **SELECTED AS SEED** (Passes all 4 conditions; ties with Ribeiro & Berry on `Near_RQ` 3/4 and `I+O`, wins tie-breaker via higher citations/year, newer year, and longest reference list) |
 | **Ribeiro & Berry (2020)** (`10.1016/j.scico.2020.102472`) | 2020 (7 yrs) | **3/4** (`P,I,O`) | 58 | 25 | 3.57 | Runner-up (Passes all 4 conditions, loses tie-breaker on citations/year: `3.57 < 11.00`) |
 | **Intana et al. (2024)** (`10.1109/jcsse61278.2024.10613719`) | 2024 (3 yrs) | **3/4** (`P,I,O`) | 23 | 2 | 0.67 | Excluded at Condition 4 (`Citations = 2 < 10`) |
 | **Kato & Tsuda (2022)** (`10.1016/j.procs.2022.09.205`) | 2022 (5 yrs) | 2/4 (`P,I`) | 27 | 17 | 3.40 | Excluded at Condition 2 (`Near_RQ < 3/4`) |
