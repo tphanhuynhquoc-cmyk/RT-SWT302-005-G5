@@ -1,28 +1,20 @@
-# PRISMA 2020 Flow Summary — Nguồn: ACM Digital Library
+# PRISMA flow (SP27-W3-03, nhóm RT-SWT302-005-G5)
 
-## 1. Identification of studies via databases (ACM Digital Library)
-* **Records identified from ACM Digital Library:** `[Tổng số dòng trong 01_all_records.csv]`
-* **Records removed before screening:**
-  * Duplicate records removed: `[Số bài trùng bị loại]`
-  * Records marked as ineligible by automation/filters: `[Số bài loại do filter năm/ngôn ngữ/loại bài, nếu có = 0]`
-* **Records screened (Title & Abstract):** `[Số dòng trong file screening T&A]`
-  * Records excluded: `[Số bài loại ở bước T&A]`
-* **Reports sought for retrieval / assessed for eligibility (Full-text):** `[Số dòng trong file screening Full-text]`
-  * Reports excluded (kèm lý do): `[Số bài loại ở bước Full-text]` (VD: Out of scope: X, No empirical data: Y)
-* **Studies included from database search:** **7** (`ACM_02`, `ACM_09`, `ACM_30`, `ACM_50`, `ACM_55`, `ACM_57`, `ACM_65`)
-
----
-
-## 2. Identification of studies via other methods (Snowballing)
-* **Seed paper used:** `ACM_09` — *Context-Adaptive Requirements Defect Prediction through Human-LLM Collaboration* (DOI: `10.1145/3786582.3786843`)
-* **Records identified from Snowballing:** `[Tổng = Forward + Backward]`
-  * **Forward snowballing (Cited by):** **2** records (từ IEEE Xplore)
-  * **Backward snowballing (References):** `[Số bài bạn nhặt từ 46 references của ACM_09, VD: 6]` records
-* **Records screened & assessed for eligibility:** `[Số bài sau khi loại trùng với 01_all_records.csv]`
-  * Records excluded: `[Số bài bị loại kèm lý do, VD: 1 bài Forward loại do Out of scope - sinh req từ code]`
-* **Studies included from Snowballing:** `[Số bài INCLUDE thêm, VD: 0 hoặc 1]`
-
----
-
-## 3. Total Studies Included in Review
-* **Total included studies (ACM + Snowballing):** **`[7 + Số bài INCLUDE từ Snowballing]`** papers *(khớp với tổng số hàng trong file `evidence-table.md`)*
+| Giai đoạn | Số lượng | Cách tính |
+|---|---:|---|
+| **1. Identification via databases (ACM Digital Library)** | | |
+| Records exported từ ACM Digital Library | 84 | Số bản ghi nguồn ACM trong `02_all_records_round2.csv` (`ACM_001`–`ACM_084`) |
+| Duplicates removed | 0 | Đếm DOI trùng |
+| Records screened (Round 1: Title/Abstract) | 84 | |
+| Excluded at Round 1 | 69 | |
+| Reports assessed for eligibility (Round 2: Full-text) | 15 | Round 1 Include (`6`) + Unsure (`9`) |
+| Excluded at Round 2 | 8 | `IC-I` (5), `EC-N` (4), `EC-O` (2), `IC-E` (2), `IC-L` (1) *(một bài có thể có 2 tiêu chí)* |
+| **Studies included from database search** | **7** | `ACM_002`, `ACM_009`, `ACM_030`, `ACM_050`, `ACM_055`, `ACM_057`, `ACM_065` |
+| **2. Identification via other methods (Snowballing)** | | |
+| Records identified from Snowballing (Seed: `ACM_009`) | 2 | Forward snowballing (Cited by trên IEEE Xplore): `SB_F01`, `SB_F02` *(0 trùng với ACM)* |
+| Excluded at Round 1 (Title/Abstract) | 1 | `SB_F01` (`IC-I / EC-O`: sinh requirements từ code, ngoài phạm vi) |
+| Reports assessed for eligibility (Round 2: Full-text) | 1 | `SB_F02` (Round 1 Unsure) |
+| Excluded at Round 2 | 1 | `SB_F02` (`EC-A / IC-E`: không truy cập được full-text IEEE Xplore; bài workshop 4 trang) |
+| **Studies included from Snowballing** | **0** | |
+| **3. Total Included Studies** | | |
+| **Total studies included in synthesis** | **7** | Khớp với 7 dòng trong `03_included_studies.csv` và `evidence-table.md` |
