@@ -9,4 +9,5 @@
 | Số hits gốc trên ACM DL | 84 |
 | Số bản ghi xuất / đưa vào screening | 84 |
 | Khoảng năm trong dữ liệu | 2017–2026 |
-| Ghi chú | Các bản ghi có Record ID ACM_001–ACM_084; Round 1 theo Title/Abstract, Round 2 theo Full-text. |
+| Ghi chú | Các bản ghi có Record ID ACM_001–ACM_084; Round 1 theo Title/Abstract, Round 2 theo Full-text. 
+           Các bản ghi nguồn chính có Record ID `ACM_001`–`ACM_084` (84 records); Round 1 theo Title/Abstract, Round 2 theo Full-text. Ngoài ra thực hiện Forward Snowballing từ seed `ACM_009` (DOI: `10.1145/3786582.3786843`) thu được 2 records (`SB_F01`, `SB_F02`), cả 2 bị loại sau screening (`EC-O/IC-I` và `EC-A`). |
