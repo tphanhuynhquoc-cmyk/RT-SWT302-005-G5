@@ -1,4 +1,3 @@
-[prisma-flow.md](https://github.com/user-attachments/files/36085839/prisma-flow.md)
 # PRISMA flow (SP27-W3-03, nhóm RT-SWT302-005-G5)
 
 | Giai đoạn | Số lượng | Cách tính |
