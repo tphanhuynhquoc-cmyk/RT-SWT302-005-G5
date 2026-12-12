@@ -19,3 +19,25 @@
 ## Notes
 - Any manual row deletions made during cleanup were applied consistently across working records so v1 counts match the final exported `02_after_screening_v1.csv`.
 - Full-text retrieval (Step 5) completed for the 46 `INCLUDE` records; Round 2 full-text screening (`03_after_screening_v2.csv`) is next.
+
+## Record Counts & Screening Summary (v2 — Full-Text)
+
+- **Full-text retrieved & assessed (`03_final_included.csv` base):** 46
+- **Round 2 (`v2_decision`):**
+  - INCLUDE: 12
+  - EXCLUDE: 34
+
+## Snowballing Log (Step 7 — 1-Hop)
+
+- **Seed Paper:** Zakeri-Nasrabadi & Parsa (2024), *Natural language requirements testability measurement based on requirement smells*, DOI: `10.1007/s00521-024-09730-x`
+
+| DOI seed | Vòng | Hướng | Số đã lướt | Số thêm vào 01 | Số include cuối |
+| :--- | :---: | :--- | :---: | :---: | :---: |
+| `10.1007/s00521-024-09730-x` | 1 | Lùi (Backward) | 80 | 6 | 2 |
+| `10.1007/s00521-024-09730-x` | 1 | Tiến (Forward) | 12 | 2 | 0 |
+
+## Final Personal Totals (Search + Snowballing)
+
+- **`01_all_records.csv`:** 370 (362 search + 8 snowballing)
+- **`02_after_screening_v1.csv`:** 54 (46 search + 8 snowballing)
+- **`03_final_included.csv`:** 54 (14 INCLUDE + 40 EXCLUDE)
