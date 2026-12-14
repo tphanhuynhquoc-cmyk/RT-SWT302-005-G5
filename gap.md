@@ -2,7 +2,7 @@
 # Phân tích Khoảng trống Nghiên cứu Cá nhân (`gap-analysis.md`)
 
 - **Đề tài:** `SP27-W3-03` — *Prevalence of Flagged Ambiguous Requirement Sentences in PURE: Two Lexicons*
-- **Sinh viên thực hiện:** Lê Hoàng Đăng Khoa — **MSSV:** `SE203548` (Lớp: `BL3W`)
+- **Sinh viên thực hiện:** Lê Hồng Đăng Khoa — **MSSV:** `SE203548` 
 - **Nhóm:** `RT-SWT302-005-G5` | **Nhánh CSDL cá nhân:** OpenAlex (+ Snowballing Semantic Scholar)
 - **Nguồn tổng hợp:** `LHDKhoa_SE203548_Evidence_Table.xlsx` (**7 bài Final Included**: 4 bài phễu chính + 3 bài Snowballing)
 - **Mục tiêu đối chiếu:** Main RQ, Sub-RQ1, Sub-RQ2 theo giao thức `rq-check.md`
