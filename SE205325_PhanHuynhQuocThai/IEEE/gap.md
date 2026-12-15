@@ -1,0 +1,59 @@
+Phân tích Khoảng trống Nghiên cứu Cá nhân
+- Đề tài: SP27-W3-03 - Prevalence of Flagged Ambiguous Requirement Sentences in PURE: Two Lexicons
+- Sinh viên: Phan Huỳnh Quốc Thái - MSSV: SE205325
+- Nhóm: RT-SWT302-005-G5 | Nhánh CSDL cá nhân: IEEE
+- Nguồn tổng hợp: evidence-table.xlsx
+- Mục tiêu đối chiếu: Main RQ, Sub-RQ1, Sub-RQ2 theo giao thức rq-check.md
+
+| Paper | Tool/LLM | Dataset | Metric | Đối chứng | Kết quả | Code | Hạn chế | Gần RQ | Tin cậy |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| An NLP-Based Approach for Detecting Ambiguity of Thai Software Requirements Specification (2024) 21st International Joint Conference on Computer Science and Software Engineering (JCSSE) DOI: 10.1109/JCSSE61278.2024.10613719 | SRAD (Software Requirement Ambiguity Detector - prototype web Django + Python 3.8), PyThaiNLP (newmm), ORCHID POS tagger (không dùng LLM) | Bộ 250 yêu cầu SRS tiếng Thái từ 7 hệ thống trực tuyến: Hotel Management (22), Tour Package Booking (39), Transport Management (34), Registration (43), E-commerce (81), Hospital Information (17), Document Management (14); kèm 495 test data kiểm thử | %Pass kiểm thử (93.13%), Precision (85.61%), Recall (63.48%), Overall Accuracy (66.4%), TP/FP/FN/TN (113 / 65 / 19 / 31), số lượng và % xuất hiện từ mơ hồ theo loại (287 lần / 10.09%) | Đối chiếu kết quả phát hiện của công cụ SRAD với nhận định thủ công của 5 chuyên gia (2 senior software engineers, 2 senior developers, 1 NLP practitioner, >= 5 năm kinh nghiệm); có so sánh định tính với các công cụ/nghiên cứu trước (Paska, Dower, SR-Elicitor, AQUSA, Smella, SREE, RESI, NL20CL) | Kiểm thử: 461/495 test đạt 93.13% (Scope 47.69% do 34 test fail với DDAN). Đánh giá 250 yêu cầu: Precision = 85.61%, Recall = 63.48%, Overall Accuracy = 66.4%, tổng 287 lần mơ hồ (Vague: 111 / 3.9%, Coordination: 90 / 3.16%, Referential: 53 / 1.86%, Scope: 33 / 1.16%) | None | Recall thấp (63.48%) và Overall Accuracy 66.4% do nhiều FP (65) khi gắn cờ quá tay (liên từ giữa danh từ...) | | Vừa (có dữ liệu SRS thực tế 250 yêu cầu và đối chiếu 5 chuyên gia, nhưng bộ dữ liệu nhỏ, Recall 63.48% và chưa báo cáo chỉ số đồng thuận liên chuyên gia) |
+| Identification of Intra-Domain Ambiguity using Transformer-based Machine Learning (2022) 1st Intl. Workshop on Natural Language-Based Software Engineering (NLBSE'22) DOI: 10.1145/3528588.3528651 | BERT-base-uncased (12 encoder layers, 12 attention heads, 768-hidden, 110M params), scikit-learn K-means, NLTK (sent_tokenize, stopwords) | Corpus Wikipedia tiếng Anh crawl theo cây danh mục (BFS, tối đa 10,000 trang/miền): (1) CS corpus, (2) Multi-domain corpus, ... | Cosine similarity (ngưỡng > 0.45), WCSS (Within-Cluster Similarity Score cho K = 1..11), danh sách từ tương đồng cao nhất và câu ví dụ theo từng cụm ngữ cảnh (không dùng metric giám sát) | So sánh kết quả phân cụm ngữ cảnh giữa corpus đơn miền CS và corpus đa miền; đối chiếu với các phương pháp word embedding phát hiện cross-domain ambiguity trước đó | Không có metric số định lượng chung | https://github.com/ambarish-moharil/intradomain https://github.com/ambarish-moharil/intradomain | Construct validity: không có ground truth nên không đo Precision/Recall/F1, dữ liệu crawl Wikipedia chưa đại diện hoàn toàn cho SRS công nghiệp; Internal validity: dữ liệu lệch kích thước giữa các miền, nguy cơ thiên lệch khi tự đánh giá cụm | | Thấp-Vừa (phương pháp không giám sát, không có ground truth và không có metric định lượng chuẩn, dữ liệu từ Wikipedia thay vì SRS công nghiệp) |
+| Classification And Prioritization Of Requirements Smells Using Machine Learning Techniques (2023) International Conference on Information and Communication Technology for Development for Africa (ICT4DA) DOI: 10.1109/ICT4DA59526.2023.10302263 | Scikit-learn / ML classifiers (Logistic Regression, SVM linear kernel, Multinomial Naive Bayes, Decision Tree, KNN), SMOTE, TF-IDF, Bag of Words (BoW), NLTK (word_tokenize, POS tagging) | 3,100 yêu cầu (functional & non-functional) tiếng Anh từ dự án học thuật/doanh nghiệp, sách và kho trực tuyến (ZENODO & Kaggle: 880 yêu cầu), gồm Wollo Univ. (826), Bahirdar Univ. (761), Online repo (880), Debre Markos (220), Dima Tech (174), A+ (116), CBM (50), EPION (38), Book (35); khảo sát severity từ 55 kỹ sư > 4 năm kinh nghiệm | Accuracy, Precision, Recall, F1-score (chia tập 80/20); điểm ưu tiên smell (0-5: Immediate = 5, High = 4, Medium = 3, Low = 2, Cosmetic = 1, no smell = 0) | So sánh giữa 5 thuật toán ML | Phân loại 10 lớp smell | None | Bài không có mục riêng mang tên Threats to Validity; có nêu hạn chế về dữ liệu gộp từ nhiều dự án khiến xếp hạng ưu tiên chung dễ giống xếp hạng dự án, một số yêu cầu thiếu mức ưu tiên gốc nên phải gán theo MoSCoW và bơm từ cân bằng | | Vừa (tập dữ liệu lớn 3,100 yêu cầu và có metric đầy đủ cho cả phân loại lẫn ưu tiên hóa, nhưng có bơm từ tạo cân bằng dữ liệu và không báo cáo độ đồng thuận liên chuyên gia) |
+```[cite: 51]
+
+2. Các Khoảng trống Nghiên cứu Cá nhân
+Gap 1 - Hiệu suất phát hiện sự mơ hồ trong yêu cầu phần mềm còn hạn chế (Ambiguity Detection Performance)
+- Hiện trạng trong Evidence Table:
+  - An NLP-Based Approach for Detecting Ambiguity of Thai Software Requirements Specification (2024) đạt Precision = 85.61%, nhưng Recall chỉ đạt 63.48% và Overall Accuracy = 66.4%. Kết quả cho thấy phương pháp vẫn bỏ sót một số lượng đáng kể các trường hợp ambiguity thực tế.
+  - Paper ghi nhận 65 False Positives và 19 False Negatives khi đánh giá trên 250 yêu cầu SRS.
+  - Identification of Intra-Domain Ambiguity using Transformer-based Machine Learning (2022) sử dụng BERT kết hợp K-means, nhưng không cung cấp các chỉ số đánh giá định lượng tiêu chuẩn như Precision, Recall và F1-score.
+  - Classification And Prioritization Of Requirements Smells Using Machine Learning Techniques (2023) có đánh giá bằng Accuracy, Precision, Recall và F1-score, nhưng tập trung vào phân loại Requirements Smells thay vì trực tiếp đánh giá hiệu suất phát hiện ambiguity.
+- Khoảng trống: Các phương pháp hiện tại vẫn tồn tại hạn chế về khả năng phát hiện đầy đủ ambiguity, trong khi một số phương pháp không cung cấp hệ thống metric định lượng thống nhất để đánh giá hiệu quả. Cần nghiên cứu và đánh giá các phương pháp phát hiện ambiguity với Precision, Recall, F1-score và khả năng giảm False Positives/False Negatives trên dữ liệu Software Requirements.
+
+Gap 2 - Hạn chế về tính đa dạng và khả năng tổng quát hóa của Dataset (Dataset Diversity and Generalizability)
+- Hiện trạng trong Evidence Table:
+  - An NLP-Based Approach (2024) sử dụng 250 yêu cầu SRS bằng tiếng Thái, được thu thập từ 7 hệ thống trực tuyến. Dataset tập trung vào một ngôn ngữ, chưa chứng minh khả năng áp dụng trên các ngôn ngữ khác.
+  - Identification of Intra-Domain Ambiguity (2022) sử dụng dữ liệu Wikipedia tiếng Anh, bao gồm corpus Computer Science và corpus đa miền, thay vì dữ liệu Software Requirements thực tế. Do đó, khả năng áp dụng trực tiếp vào môi trường SRS công nghiệp chưa được xác minh.
+  - Classification And Prioritization Of Requirements Smells (2023) sử dụng 3.100 requirements từ nhiều nguồn khác nhau, nhưng việc tổng hợp dữ liệu từ nhiều dự án có thể tạo ra sự khác biệt về phong cách viết và phân phối dữ liệu.
+  - Các paper chưa cung cấp bằng chứng đầy đủ về khả năng tổng quát hóa của phương pháp trên nhiều ngôn ngữ, lĩnh vực và bộ dữ liệu SRS độc lập.
+- Khoảng trống: Thiếu đánh giá có hệ thống về khả năng tổng quát hóa của các phương pháp NLP/ML trong phát hiện ambiguity trên các bộ dữ liệu Software Requirements có sự khác biệt về ngôn ngữ, lĩnh vực và nguồn thu thập. Cần nghiên cứu khả năng duy trì hiệu suất phát hiện khi áp dụng mô hình trên các dataset và domain khác nhau.
+
+Gap 3 - Thiếu Ground Truth và cơ chế đánh giá độ tin cậy của kết quả phát hiện (Ground Truth and Evaluation Reliability)
+- Hiện trạng trong Evidence Table:
+  - An NLP-Based Approach (2024) đối chiếu kết quả phát hiện với đánh giá thủ công của 5 chuyên gia, gồm software engineers, developers và NLP practitioner. Tuy nhiên, nghiên cứu không báo cáo chỉ số đồng thuận liên chuyên gia (Inter-rater Agreement).
+  - Identification of Intra-Domain Ambiguity (2022) sử dụng phương pháp phân cụm không giám sát, không có Ground Truth để xác nhận kết quả. Nghiên cứu cũng không báo cáo Precision, Recall hoặc F1-score.
+  - Classification And Prioritization Of Requirements Smells (2023) khảo sát severity từ 55 kỹ sư có kinh nghiệm, nhưng một số yêu cầu không có mức ưu tiên ban đầu nên phải gán lại theo MoSCoW.
+  - Các phương pháp đánh giá và cách xây dựng nhãn dữ liệu giữa các nghiên cứu chưa thống nhất.
+- Khoảng trống: Chưa có cơ sở đánh giá Ground Truth và độ tin cậy của nhãn dữ liệu được chuẩn hóa xuyên suốt các phương pháp phát hiện ambiguity trong tập nghiên cứu hiện tại. Cần xây dựng hoặc sử dụng bộ dữ liệu được nhiều chuyên gia đánh giá độc lập, kết hợp các chỉ số Inter-rater Agreement và metric đánh giá định lượng để tăng độ tin cậy của kết quả.
+
+Gap 4 - Thiếu đánh giá so sánh trực tiếp giữa các phương pháp NLP, ML, Transformer và LLM (Comparative Evaluation of AI-based Approaches)
+- Hiện trạng trong Evidence Table:
+  - An NLP-Based Approach (2024) sử dụng PyThaiNLP và ORCHID POS Tagger, không sử dụng LLM.
+  - Identification of Intra-Domain Ambiguity (2022) sử dụng BERT kết hợp K-means để phân tích ngữ cảnh và phát hiện ambiguity.
+  - Classification And Prioritization Of Requirements Smells (2023) sử dụng các thuật toán Machine Learning truyền thống gồm Logistic Regression, SVM, Multinomial Naive Bayes, Decision Tree và KNN.
+  - Các nghiên cứu sử dụng những phương pháp và mục tiêu đánh giá khác nhau, chưa có sự so sánh trực tiếp giữa các nhóm phương pháp trên cùng một bộ dữ liệu và cùng một tiêu chí đánh giá.
+  - Trong 3 paper hiện có, chưa có paper nào báo cáo thực nghiệm sử dụng LLM để trực tiếp phát hiện ambiguity trong Software Requirements.
+- Khoảng trống: Trong phạm vi Evidence Table hiện tại, chưa có bằng chứng về một thực nghiệm so sánh trực tiếp giữa NLP truyền thống, Machine Learning, Transformer và LLM trên cùng một bộ dữ liệu Software Requirements. Cần nghiên cứu khả năng ứng dụng và so sánh các phương pháp AI khác nhau nhằm xác định hiệu quả, ưu điểm và hạn chế của từng phương pháp trong phát hiện ambiguity.
+
+
+3. Ma trận Truy vết Bằng chứng (Evidence-to-Gap Traceability)
+
+| GAP Cá nhân | Bài chứng minh | Dữ liệu trích xuất | Liên kết nghiên cứu |
+|---|---|---|---|
+| Gap 1: Hiệu suất phát hiện ambiguity còn hạn chế | `An NLP-Based Approach (2024)`; `Identification of Intra-Domain Ambiguity (2022)` | Recall = 63.48%; Overall Accuracy = 66.4%; 65 False Positives (FP); 19 False Negatives (FN). Paper 2022 không báo cáo Precision, Recall và F1-score. | Đánh giá hiệu quả phát hiện ambiguity |
+| Gap 2: Thiếu tính đa dạng và khả năng tổng quát hóa Dataset | `An NLP-Based Approach (2024)`; `Identification of Intra-Domain Ambiguity (2022)`; `Classification and Prioritization (2023)` | 250 yêu cầu SRS bằng tiếng Thái; dữ liệu Wikipedia tiếng Anh thay vì SRS công nghiệp; 3.100 requirements được tổng hợp từ nhiều nguồn. | Khả năng tổng quát hóa trên nhiều Dataset/Domain |
+| Gap 3: Thiếu Ground Truth và đánh giá độ tin cậy | `An NLP-Based Approach (2024)`; `Identification of Intra-Domain Ambiguity (2022)`; `Classification and Prioritization (2023)` | 5 chuyên gia tham gia đánh giá nhưng không báo cáo Inter-rater Agreement; paper 2022 không có Ground Truth; paper 2023 có một số nhãn ưu tiên được gán theo MoSCoW. | Độ tin cậy của dữ liệu và kết quả đánh giá |
+| Gap 4: Thiếu so sánh trực tiếp giữa các phương pháp AI | Cả 3 paper trong `Evidence_Table` | NLP truyền thống (2024); BERT + K-means (2022); 5 thuật toán ML (2023). Chưa có so sánh trực tiếp giữa các phương pháp trên cùng Dataset; chưa có thực nghiệm LLM trong 3 paper. | So sánh hiệu quả các phương pháp AI trong phát hiện ambiguity |
+
+Nguồn bằng chứng:evidence-table.md (các dòng 3–5).
