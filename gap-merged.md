@@ -27,7 +27,7 @@ Từ việc phân tích 4 khoảng trống trên, nhóm nghiên cứu tích hợ
 
 ---
 
-## 3. BIỆN LUẬN LỰA CHỌN GAP CHO PROPOSAL (VÌ SAO CHỌN — VÌ SAO LOẠI)
+## 3. BIỆN LUẬN LỰA CHỌN GAP CHO PROPOSAL
 
 Trong quá trình bảo vệ đề tài môn SWT301, nhóm đã cân nhắc kỹ lưỡng giữa 4 GAP rút ra từ 28 bài báo trong Evidence Table. Quyết định của nhóm là: **Lấy GAP 2 làm trục nghiên cứu hạt nhân**, kết hợp có chọn lọc bối cảnh của GAP 1, phương pháp kiểm định của GAP 3 và giao thức của GAP 4 để hình thành **GAP Chốt**; đồng thời **không chọn GAP 1, GAP 3, GAP 4 làm đề tài nghiên cứu độc lập**.
 
@@ -43,7 +43,7 @@ Trong quá trình bảo vệ đề tài môn SWT301, nhóm đã cân nhắc kỹ
 
 ---
 
-### 3.2. Vì sao LOẠI 3 GAP còn lại (Không chọn làm đề tài độc lập)?
+### 3.2. Vì sao loại 3 GAP còn lại?
 
 | GAP không chọn độc lập | Lý do LOẠI khỏi vị trí đề tài độc lập | Phần giá trị được KẾ THỪA vào Proposal |
 | :--- | :--- | :--- |
