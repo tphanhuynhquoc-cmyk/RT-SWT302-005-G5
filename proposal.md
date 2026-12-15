@@ -8,6 +8,7 @@ Nguyễn Phước Việt (SE203446)
 Nguyễn Đăng Huy (SE203670)
 Phan Huỳnh Quốc Thái (SE205325)  
 **Giảng viên hướng dẫn:** Lê Thị Quỳnh Chi
+
 **Topic code:** SP27-W3-03 | **Ngày nộp:** 2026-12-16 | **Version:** 1.0  
 **Xung đột lợi ích và hỗ trợ:** Không có (nghiên cứu độc lập sử dụng mã nguồn mở và bộ dữ liệu công khai PURE).
 
