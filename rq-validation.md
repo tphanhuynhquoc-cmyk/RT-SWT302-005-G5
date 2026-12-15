@@ -2,7 +2,7 @@
 
 - **Đề tài:** `SP27-W3-03` — *Prevalence of Flagged Ambiguous Requirement Sentences in PURE: Two Lexicons*
 - **Nhóm thực hiện:** `RT-SWT302-005-G5`
-- **Thành viên:** Lê Hoàng Đăng Khoa (OpenAlex), Nguyễn Phú An (Semantic Scholar), Nguyễn Phước Việt (Google Scholar), Bùi Đức Huy (ACM), Thái (IEEE).
+- **Thành viên:** Lê Hồng Đăng Khoa (OpenAlex), Nguyễn Phú An (Semantic Scholar), Nguyễn Phước Việt (Google Scholar), Nguyễn Đăng Huy (ACM), Phan Huỳnh Quốc Thái (IEEE).
 - **Mục tiêu:** Xác định bài toán phản chứng, chốt paper gần nhất, kiểm định bảng gap và rà soát khả thi (Bảng A & B) trước khi khóa RQ và viết Proposal v1.0.
 
 ---
