@@ -1,7 +1,7 @@
 # Research Proposal: Prevalence of Flagged Ambiguous Requirement Sentences in PURE: Two Lexicons
 
 **Nhóm:** RT-SWT302-005-G5  
-**Thành viên:** Lê Hoàng Đăng Khoa (SE203548), Nguyễn Phú An (SE190329), Nguyễn Phước Việt (SE203446), Bùi Đức Huy (MSSV), Thái (MSSV)  
+**Thành viên:** Lê Hồng Đăng Khoa (SE203548), Nguyễn Phú An (SE190329), Nguyễn Phước Việt (SE203446), Bùi Đức Huy (MSSV), Thái (MSSV)  
 **Giảng viên hướng dẫn:** [Tên Giảng Viên]  
 **Topic code:** SP27-W3-03 | **Ngày nộp:** 2026-12-16 | **Version:** 1.0  
 **Xung đột lợi ích và hỗ trợ:** Không có (nghiên cứu độc lập sử dụng mã nguồn mở và bộ dữ liệu công khai PURE).
